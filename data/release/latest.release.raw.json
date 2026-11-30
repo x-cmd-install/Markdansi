@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 111,
       "digest": "sha256:360e6de37a3c6e322cf8c44eced623e74f0083d5269143f5db41eb8e4fed475c",
-      "download_count": 3,
+      "download_count": 4,
       "created_at": "2026-11-16T06:56:05Z",
       "updated_at": "2026-11-16T06:56:05Z",
       "browser_download_url": "https://github.com/steipete/Markdansi/releases/download/v0.3.9/PACKAGE-PLAN.json"
