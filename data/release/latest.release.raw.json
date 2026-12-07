@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 24001,
       "digest": "sha256:6501d54dbf7475db42c3c4c8cce0946ab2c1b3d38939ea578e6ff5eccdd16302",
-      "download_count": 4,
+      "download_count": 5,
       "created_at": "2026-11-16T06:56:07Z",
       "updated_at": "2026-11-16T06:56:07Z",
       "browser_download_url": "https://github.com/steipete/Markdansi/releases/download/v0.3.9/markdansi-0.3.9.tgz"
