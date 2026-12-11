@@ -47,12 +47,12 @@ Total: **4,774** lines of code across **28** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-10 | 1 | 2 | 4 | 0 | 0 | 3 |
-| last60d | 2026-10-11 | 5 | 12 | 5 | 1 | 0 | 11 |
-| 90d | 2026-09-11 | 6 | 21 | 5 | 1 | 0 | 19 |
-| last180d | 2026-06-13 | 8 | 33 | 5 | 1 | 0 | 39 |
-| 360d | 2025-12-15 | 16 | 35 | 5 | 1 | 0 | 96 |
-| last720d | 2024-12-20 | 20 | 35 | 5 | 2 | 0 | 167 |
+| 30d | 2026-11-11 | 1 | 2 | 4 | 0 | 0 | 3 |
+| last60d | 2026-10-12 | 4 | 11 | 5 | 1 | 0 | 11 |
+| 90d | 2026-09-12 | 6 | 21 | 5 | 1 | 0 | 19 |
+| last180d | 2026-06-14 | 8 | 33 | 5 | 1 | 0 | 39 |
+| 360d | 2025-12-16 | 16 | 35 | 5 | 1 | 0 | 96 |
+| last720d | 2024-12-21 | 20 | 35 | 5 | 2 | 0 | 167 |
 
 ## Release assets
 
@@ -73,4 +73,4 @@ Install metadata for Markdansi lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261210.yml` · 2026-12-10T15:24:01Z._
+_Snapshot: `data/card/261211.yml` · 2026-12-11T15:45:33Z._
