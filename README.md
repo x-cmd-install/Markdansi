@@ -14,14 +14,14 @@ x install Markdansi
 
 ## Code insight
 
-Total: **4,774** lines of code across **28** files in the top 5 languages.
+Total: **5,393** lines of code across **28** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| TypeScript | 3,136 | 88 | 258 | 17 |
-| Yaml | 1,540 | 0 | 378 | 2 |
+| TypeScript | 3,790 | 93 | 289 | 17 |
+| Yaml | 1,505 | 0 | 368 | 2 |
 | Json | 98 | 0 | 0 | 2 |
-| Markdown | 0 | 432 | 180 | 7 |
+| Markdown | 0 | 435 | 181 | 7 |
 
 ## Source
 
@@ -32,7 +32,7 @@ Total: **4,774** lines of code across **28** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.3.9` (2026-11-16)
-- **Last commit**: 2026-11-21
+- **Last commit**: 2026-12-12
 - **Assets in release**: 5
 
 ## Popularity
@@ -41,18 +41,18 @@ Total: **4,774** lines of code across **28** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 20 · **Merged PRs**: 35 · **Open PRs**: 5 · **Closed issues**: 2 · **Open issues**: 0 · **Commits**: 167
+- **Releases**: 20 · **Merged PRs**: 36 · **Open PRs**: 0 · **Closed issues**: 2 · **Open issues**: 0 · **Commits**: 168
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 1 | 2 | 4 | 0 | 0 | 3 |
-| last60d | 2026-10-12 | 4 | 11 | 5 | 1 | 0 | 11 |
-| 90d | 2026-09-12 | 6 | 21 | 5 | 1 | 0 | 19 |
-| last180d | 2026-06-14 | 8 | 33 | 5 | 1 | 0 | 39 |
-| 360d | 2025-12-16 | 16 | 35 | 5 | 1 | 0 | 96 |
-| last720d | 2024-12-21 | 20 | 35 | 5 | 2 | 0 | 167 |
+| 30d | 2026-11-12 | 1 | 3 | 0 | 0 | 0 | 4 |
+| last60d | 2026-10-13 | 4 | 12 | 0 | 1 | 0 | 12 |
+| 90d | 2026-09-13 | 6 | 22 | 0 | 1 | 0 | 20 |
+| last180d | 2026-06-15 | 8 | 34 | 0 | 1 | 0 | 40 |
+| 360d | 2025-12-17 | 16 | 36 | 0 | 1 | 0 | 97 |
+| last720d | 2024-12-22 | 20 | 36 | 0 | 2 | 0 | 168 |
 
 ## Release assets
 
@@ -73,4 +73,4 @@ Install metadata for Markdansi lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261211.yml` · 2026-12-11T15:45:33Z._
+_Snapshot: `data/card/261212.yml` · 2026-12-12T15:05:23Z._
