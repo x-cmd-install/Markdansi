@@ -41,18 +41,18 @@ Total: **5,393** lines of code across **28** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 20 · **Merged PRs**: 36 · **Open PRs**: 0 · **Closed issues**: 2 · **Open issues**: 0 · **Commits**: 168
+- **Releases**: 20 · **Merged PRs**: 36 · **Open PRs**: 1 · **Closed issues**: 2 · **Open issues**: 0 · **Commits**: 168
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-18 | 0 | 2 | 0 | 0 | 0 | 2 |
-| last60d | 2026-10-19 | 4 | 12 | 0 | 0 | 0 | 9 |
-| 90d | 2026-09-19 | 5 | 20 | 0 | 1 | 0 | 20 |
-| last180d | 2026-06-21 | 8 | 34 | 0 | 1 | 0 | 40 |
-| 360d | 2025-12-23 | 12 | 36 | 0 | 1 | 0 | 79 |
-| last720d | 2024-12-28 | 20 | 36 | 0 | 2 | 0 | 168 |
+| 30d | 2026-11-19 | 0 | 2 | 1 | 0 | 0 | 2 |
+| last60d | 2026-10-20 | 4 | 11 | 1 | 0 | 0 | 9 |
+| 90d | 2026-09-20 | 5 | 20 | 1 | 1 | 0 | 20 |
+| last180d | 2026-06-22 | 8 | 34 | 1 | 1 | 0 | 40 |
+| 360d | 2025-12-24 | 12 | 36 | 1 | 1 | 0 | 79 |
+| last720d | 2024-12-29 | 20 | 36 | 1 | 2 | 0 | 168 |
 
 ## Release assets
 
@@ -73,4 +73,4 @@ Install metadata for Markdansi lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261218.yml` · 2026-12-18T05:56:46Z._
+_Snapshot: `data/card/261219.yml` · 2026-12-19T05:27:55Z._
