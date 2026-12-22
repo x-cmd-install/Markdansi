@@ -14,14 +14,14 @@ x install Markdansi
 
 ## 代码洞察
 
-合计: **5,393** 行代码（覆盖前 5 种语言、共 **28** 个文件）。
+合计: **5,233** 行代码（覆盖前 5 种语言、共 **27** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| TypeScript | 3,790 | 93 | 289 | 17 |
-| Yaml | 1,505 | 0 | 368 | 2 |
+| TypeScript | 3,504 | 62 | 264 | 16 |
+| Yaml | 1,631 | 0 | 409 | 2 |
 | Json | 98 | 0 | 0 | 2 |
-| Markdown | 0 | 435 | 181 | 7 |
+| Markdown | 0 | 374 | 164 | 7 |
 
 ## 源代码
 
@@ -31,8 +31,8 @@ x install Markdansi
 
 ## 发布
 
-- **最新版本**: `v0.3.9` (2026-11-16)
-- **最近提交**: 2026-12-12
+- **最新版本**: `v0.3.10` (2026-12-21)
+- **最近提交**: 2026-12-21
 - **Release 含资产**: 5 个
 
 ## 流行度
@@ -41,28 +41,28 @@ x install Markdansi
 
 ## 累计统计
 
-- **发布数**: 20 · **已合并 PR**: 36 · **开放 PR**: 1 · **已关闭 issue**: 2 · **开放 issue**: 0 · **提交数**: 168
+- **发布数**: 21 · **已合并 PR**: 40 · **开放 PR**: 1 · **已关闭 issue**: 2 · **开放 issue**: 0 · **提交数**: 172
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 0 | 1 | 1 | 0 | 0 | 1 |
-| last60d | 2026-10-22 | 3 | 8 | 1 | 0 | 0 | 6 |
-| 90d | 2026-09-22 | 5 | 20 | 1 | 1 | 0 | 20 |
-| last180d | 2026-06-24 | 8 | 34 | 1 | 1 | 0 | 39 |
-| 360d | 2025-12-26 | 12 | 36 | 1 | 1 | 0 | 54 |
-| last720d | 2024-12-31 | 20 | 36 | 1 | 2 | 0 | 168 |
+| 30d | 2026-11-22 | 1 | 5 | 1 | 0 | 0 | 5 |
+| last60d | 2026-10-23 | 4 | 10 | 1 | 0 | 0 | 10 |
+| 90d | 2026-09-23 | 6 | 24 | 1 | 1 | 0 | 24 |
+| last180d | 2026-06-25 | 9 | 38 | 1 | 1 | 0 | 43 |
+| 360d | 2025-12-27 | 12 | 40 | 1 | 1 | 0 | 58 |
+| last720d | 2025-01-01 | 21 | 40 | 1 | 2 | 0 | 172 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [ASSET-INVENTORY.json](https://github.com/steipete/Markdansi/releases/download/v0.3.9/ASSET-INVENTORY.json) | 587 B | `other` |
-| [markdansi-0.3.9.tgz](https://github.com/steipete/Markdansi/releases/download/v0.3.9/markdansi-0.3.9.tgz) | 23.4 KiB | `native/unknown` |
-| [PACKAGE-PLAN.json](https://github.com/steipete/Markdansi/releases/download/v0.3.9/PACKAGE-PLAN.json) | 111 B | `other` |
-| [RELEASE-NOTES.md](https://github.com/steipete/Markdansi/releases/download/v0.3.9/RELEASE-NOTES.md) | 575 B | `other` |
-| [SHA256SUMS](https://github.com/steipete/Markdansi/releases/download/v0.3.9/SHA256SUMS) | 340 B | `other` |
+| [ASSET-INVENTORY.json](https://github.com/steipete/Markdansi/releases/download/v0.3.10/ASSET-INVENTORY.json) | 589 B | `other` |
+| [markdansi-0.3.10.tgz](https://github.com/steipete/Markdansi/releases/download/v0.3.10/markdansi-0.3.10.tgz) | 21.2 KiB | `native/unknown` |
+| [PACKAGE-PLAN.json](https://github.com/steipete/Markdansi/releases/download/v0.3.10/PACKAGE-PLAN.json) | 113 B | `other` |
+| [RELEASE-NOTES.md](https://github.com/steipete/Markdansi/releases/download/v0.3.10/RELEASE-NOTES.md) | 829 B | `other` |
+| [SHA256SUMS](https://github.com/steipete/Markdansi/releases/download/v0.3.10/SHA256SUMS) | 341 B | `other` |
 
 ## 改进这些数据
 
@@ -73,4 +73,4 @@ Markdansi 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261221.yml` · 2026-12-21T05:54:08Z._
+_数据快照: `data/card/261222.yml` · 2026-12-22T06:56:38Z._
