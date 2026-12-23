@@ -14,14 +14,14 @@ x install Markdansi
 
 ## Code insight
 
-Total: **5,233** lines of code across **27** files in the top 5 languages.
+Total: **5,312** lines of code across **27** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| TypeScript | 3,504 | 62 | 264 | 16 |
+| TypeScript | 3,580 | 64 | 271 | 16 |
 | Yaml | 1,631 | 0 | 409 | 2 |
-| Json | 98 | 0 | 0 | 2 |
-| Markdown | 0 | 374 | 164 | 7 |
+| Json | 101 | 0 | 0 | 2 |
+| Markdown | 0 | 384 | 168 | 7 |
 
 ## Source
 
@@ -31,8 +31,8 @@ Total: **5,233** lines of code across **27** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v0.3.10` (2026-12-21)
-- **Last commit**: 2026-12-21
+- **Latest**: `v0.4.0` (2026-12-22)
+- **Last commit**: 2026-12-22
 - **Assets in release**: 5
 
 ## Popularity
@@ -41,28 +41,28 @@ Total: **5,233** lines of code across **27** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 21 · **Merged PRs**: 40 · **Open PRs**: 1 · **Closed issues**: 2 · **Open issues**: 0 · **Commits**: 172
+- **Releases**: 22 · **Merged PRs**: 43 · **Open PRs**: 0 · **Closed issues**: 2 · **Open issues**: 0 · **Commits**: 175
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 1 | 5 | 1 | 0 | 0 | 5 |
-| last60d | 2026-10-23 | 4 | 10 | 1 | 0 | 0 | 10 |
-| 90d | 2026-09-23 | 6 | 24 | 1 | 1 | 0 | 24 |
-| last180d | 2026-06-25 | 9 | 38 | 1 | 1 | 0 | 43 |
-| 360d | 2025-12-27 | 12 | 40 | 1 | 1 | 0 | 58 |
-| last720d | 2025-01-01 | 21 | 40 | 1 | 2 | 0 | 172 |
+| 30d | 2026-11-23 | 2 | 8 | 0 | 0 | 0 | 8 |
+| last60d | 2026-10-24 | 4 | 13 | 0 | 0 | 0 | 13 |
+| 90d | 2026-09-24 | 7 | 27 | 0 | 1 | 0 | 27 |
+| last180d | 2026-06-26 | 10 | 41 | 0 | 1 | 0 | 46 |
+| 360d | 2025-12-28 | 13 | 43 | 0 | 1 | 0 | 61 |
+| last720d | 2025-01-02 | 22 | 43 | 0 | 2 | 0 | 175 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [ASSET-INVENTORY.json](https://github.com/steipete/Markdansi/releases/download/v0.3.10/ASSET-INVENTORY.json) | 589 B | `other` |
-| [markdansi-0.3.10.tgz](https://github.com/steipete/Markdansi/releases/download/v0.3.10/markdansi-0.3.10.tgz) | 21.2 KiB | `native/unknown` |
-| [PACKAGE-PLAN.json](https://github.com/steipete/Markdansi/releases/download/v0.3.10/PACKAGE-PLAN.json) | 113 B | `other` |
-| [RELEASE-NOTES.md](https://github.com/steipete/Markdansi/releases/download/v0.3.10/RELEASE-NOTES.md) | 829 B | `other` |
-| [SHA256SUMS](https://github.com/steipete/Markdansi/releases/download/v0.3.10/SHA256SUMS) | 341 B | `other` |
+| [ASSET-INVENTORY.json](https://github.com/steipete/Markdansi/releases/download/v0.4.0/ASSET-INVENTORY.json) | 587 B | `other` |
+| [markdansi-0.4.0.tgz](https://github.com/steipete/Markdansi/releases/download/v0.4.0/markdansi-0.4.0.tgz) | 25.1 KiB | `native/unknown` |
+| [PACKAGE-PLAN.json](https://github.com/steipete/Markdansi/releases/download/v0.4.0/PACKAGE-PLAN.json) | 111 B | `other` |
+| [RELEASE-NOTES.md](https://github.com/steipete/Markdansi/releases/download/v0.4.0/RELEASE-NOTES.md) | 777 B | `other` |
+| [SHA256SUMS](https://github.com/steipete/Markdansi/releases/download/v0.4.0/SHA256SUMS) | 340 B | `other` |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for Markdansi lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261222.yml` · 2026-12-22T06:56:37Z._
+_Snapshot: `data/card/261223.yml` · 2026-12-23T06:16:37Z._
